@@ -196,10 +196,10 @@ body {
         box-shadow: 0 0 8px 1px #79c1e2;
       }
       50% {
-        box-shadow: 0 0 18px 4px  #4db6e7,
+        box-shadow: 0 0 18px 4px #4db6e7;
       }
       100% {
-        box-shadow: 0 0 8px 1px  #4db6e7,
+        box-shadow: 0 0 8px 1px #4db6e7;
       }
     }
 
@@ -252,4 +252,31 @@ body {
 
 .floating-icons a:hover {
   transform: scale(1.1);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.box-style:hover,
+.box-style2:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.full-width-image-section img {
+  transition: transform 3s ease;
+}
+
+.full-width-image-section img:hover {
+  transform: scale(1.03);
 }
